@@ -4,10 +4,10 @@ members = [
     "devtool",
     "rustc_public",
     "test-drive",
+    "demo",
 ]
 
 exclude = [
     "build",
-    "demo",
     "target",
 ]
